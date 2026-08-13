@@ -1,11 +1,98 @@
 ---
-import Welcome from '../components/Welcome.astro';
+import '../styles/global.css';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Cat Cafe Menu">
+  <main class="menu-container animate-fade-in">
+    
+    <div class="menu-left">
+      <h1 class="vertical-title">MENU</h1>
+    </div>
+    
+    <div class="menu-right">
+      <section class="menu-section coffee-section">
+        <div class="section-header">
+          <h2>Coffee</h2>
+          <div class="header-img-wrapper">
+             <img src="https://res.cloudinary.com/dpx6w78bt/image/upload/f_auto/q_auto/v1786597036/cat_in_mug_vaxhzp.png" alt="Cat in mug" class="header-img" />
+          </div>
+        </div>
+        <ul class="item-list">
+          <li>
+            <div class="item-row"><span class="item-name">Espurresso</span><span class="item-price">€2.50</span></div>
+            <div class="item-desc">Strong and bold, perfect for an early morning pounce.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Meowchiato</span><span class="item-price">€3.00</span></div>
+            <div class="item-desc">Classic espresso with a dash of steamed milk.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Catpuccino</span><span class="item-price">€3.20</span></div>
+            <div class="item-desc">Equal parts espresso, milk, and perfectly frothy foam.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Fluffy Latte</span><span class="item-price">€3.50</span></div>
+            <div class="item-desc">Smooth espresso with lots of steamed milk and a soft finish.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Choco-Mewcha</span><span class="item-price">€3.80</span></div>
+            <div class="item-desc">Rich espresso mixed with decadent chocolate syrup.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Vanilla Pawccino</span><span class="item-price">€3.60</span></div>
+            <div class="item-desc">Sweet vanilla blended with our signature coffee beans.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Cold Brew Hiss</span><span class="item-price">€3.40</span></div>
+            <div class="item-desc">Slowly steeped over ice for a sharp, refreshing bite.</div>
+          </li>
+        </ul>
+      </section>
+      
+      <div class="divider"></div>
+      
+      <section class="menu-section pastry-section">
+        <div class="section-header">
+          <h2>Pastry</h2>
+          <div class="header-img-wrapper">
+             <img src="https://res.cloudinary.com/dpx6w78bt/image/upload/f_auto/q_auto/v1786597035/cat_with_croissant_jol2nr.png" alt="Cat with croissant" class="header-img" />
+          </div>
+        </div>
+        <ul class="item-list">
+          <li>
+            <div class="item-row"><span class="item-name">Croissant Claw</span><span class="item-price">€2.80</span></div>
+            <div class="item-desc">Buttery, flaky pastry baked golden brown.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Purrtzel</span><span class="item-price">€2.50</span></div>
+            <div class="item-desc">A soft, warm pretzel sprinkled with coarse sea salt.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Dough-Meownut</span><span class="item-price">€2.90</span></div>
+            <div class="item-desc">Sweet glazed ring donut that's simply purr-fect.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Cream Pawff</span><span class="item-price">€3.20</span></div>
+            <div class="item-desc">Light choux pastry filled with sweet vanilla cream.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Muffin Whiskers</span><span class="item-price">€2.70</span></div>
+            <div class="item-desc">A soft blueberry muffin with a crumbly topping.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Catnip Biscotti</span><span class="item-price">€2.60</span></div>
+            <div class="item-desc">Crunchy almond biscuit perfect for dunking in your coffee.</div>
+          </li>
+          <li>
+            <div class="item-row"><span class="item-name">Tuna Tart</span><span class="item-price">€3.00</span></div>
+            <div class="item-desc">A savory, flaky tartlet filled with premium tuna and herbs.</div>
+          </li>
+        </ul>
+      </section>
+
+      <div class="footer-text">All served with love & a whisker of joy</div>
+    </div>
+    
+  </main>
 </Layout>
